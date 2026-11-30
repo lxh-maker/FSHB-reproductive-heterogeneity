@@ -1,0 +1,2 @@
+Locus,SNP,CHR,BP,Fst,pbs_eas,pbs_eur,beta_eas,beta_eur,diff_beta,P_diff_beta,95% CI_diff_beta,af_afr,af_eas,af_eur
+55,rs11031005,11,30226356.0,0.073,-0.005,0.038,-0.471,-0.197,-0.27399999999999997,1.87e-08,"[-0.370, -0.180]",0.017,0.031,0.14

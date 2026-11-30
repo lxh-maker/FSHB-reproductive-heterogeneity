@@ -1,0 +1,10 @@
+dataset,ancestry,type,n_model,n_reference,n_variants,maximum_abs_z,notes
+UKB_FSHB_AFR,AFR,protein,881.0,661,375,2.3931499054151737,Per-variant N varies; median N used; INFO>=.8; continental reference approximates ancestry
+UKB_FSHB_CSA,SAS,protein,882.0,489,396,4.370598019868354,Per-variant N varies; median N used; INFO>=.8; continental reference approximates ancestry
+UKB_FSHB_EAS,EAS,protein,245.0,504,401,1.9124995184702394,Per-variant N varies; median N used; INFO>=.8; continental reference approximates ancestry
+BBJ_Endometriosis,EAS,disease,6989.830959026594,504,465,3.1946510537632866,BBJ-only outcome; webpage precision; signed z from reported P; common reference-covered SNP set
+BBJ_Ovarian_Cyst,EAS,disease,11178.648880511353,504,465,1.4050715603096329,BBJ-only outcome; webpage precision; signed z from reported P; common reference-covered SNP set
+BBJ_UF,EAS,disease,47450.886445242366,504,465,4.51606276008484,BBJ-only outcome; webpage precision; signed z from reported P; common reference-covered SNP set
+BBJ_Uterine_prolapse,EAS,disease,1683.352013629608,504,465,3.3743136485686462,BBJ-only outcome; webpage precision; signed z from reported P; common reference-covered SNP set
+Fibroid_AFR,AFR,disease,16696.57244145909,661,460,3.060952380952381,AFR meta-analysis and continental reference; admixed LD mismatch possible
+KARMA_FSHB,EUR,protein,453.0,503,440,4.255807544907798,Independent Olink cohort; variable N; EUR503 reference; common SNP set

@@ -1,0 +1,7 @@
+{
+  "source_DOI": "10.1038/s41588-025-02393-x",
+  "Chinese_only": "12,419 cases; 34,235 controls in ASA, CHB, ASI and SNP6. Distinct from mixed file.",
+  "European_or_mixed": "Includes FinnGen and Cambridge/EGCUT resources; not fully independent of discovery or Day2015.",
+  "ST14_limitation": "beta_eas and beta_eur are native signed coefficients; P_diff_beta tests ancestry difference, NOT PCOS association; no EAS SE/P is supplied for this row. Do not use it as the validation P.",
+  "candidate_rs11031005_native_EAS_beta": -0.471
+}

@@ -1,0 +1,2 @@
+protective_group_mean,ovulatory_minus_protective,ovulatory_group_mean,contrast_se,contrast_z,contrast_p,within_group_Q,within_group_Q_df,within_group_Q_p,model,note
+-0.11956929604391797,0.24228760722531426,0.12271831118139628,0.014431990198541312,16.788232523176397,2.9757573133173823e-63,39.1345543314351,6,6.735790402389339e-07,independence-only secondary sensitivity,"includes anovulation, which failed global FDR"

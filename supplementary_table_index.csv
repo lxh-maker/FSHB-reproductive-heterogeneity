@@ -1,0 +1,142 @@
+table,file,description
+Legacy audit,README.md,Original result table; original source directions retained unless otherwise identified
+Legacy audit,reviewer_LD_credible_sets.csv,Original result table; original source directions retained unless otherwise identified
+Legacy audit,reviewer_LD_PIPs.csv.gz,Original result table; original source directions retained unless otherwise identified
+S10,S10_exploratory_hormone_paths.csv,Original result table; original source directions retained unless otherwise identified
+S11,S11_hormone_heterogeneity_sensitivity.csv,Original result table; original source directions retained unless otherwise identified
+S12,S12_LD_regularization_sensitivity.csv,Original result table; original source directions retained unless otherwise identified
+S13,S13_multitrait_colocalization.csv,Original result table; original source directions retained unless otherwise identified
+S14,S14_sample_cohort_overlap.csv,Original result table; original source directions retained unless otherwise identified
+S15,S15_validation_designs.csv,Original result table; original source directions retained unless otherwise identified
+S16,S16_HyPrColoc_variant_contributions.csv,Original result table; original source directions retained unless otherwise identified
+S1,S1_outcomes_and_coverage.csv,Original result table; original source directions retained unless otherwise identified
+S2,S2_global_fdr_associations.csv,Original result table; original source directions retained unless otherwise identified
+S3,S3_FSHB_all_33_outcomes.csv,Original result table; original source directions retained unless otherwise identified
+S4,S4_all_53498_tests.tsv.gz,Original result table; original source directions retained unless otherwise identified
+S5,S5_FSHB_credible_sets.csv,Original result table; original source directions retained unless otherwise identified
+S6,S6_FSHB_variant_PIPs.csv,Original result table; original source directions retained unless otherwise identified
+S7,S7_curated_phenotype_associations.csv,Original result table; original source directions retained unless otherwise identified
+S8,S8_single_cell_expression.csv,Original result table; original source directions retained unless otherwise identified
+S9,S9_donor_pseudobulk.csv,Original result table; original source directions retained unless otherwise identified
+Legacy audit,strengthening_hormone_indirect_covariance_sensitivity.csv,Original result table; original source directions retained unless otherwise identified
+Legacy audit,strengthening_hormone_ld_harmonised.csv,Original result table; original source directions retained unless otherwise identified
+Legacy audit,strengthening_hormone_ld_leave_one_out.csv,Original result table; original source directions retained unless otherwise identified
+Legacy audit,strengthening_hormone_ld_mr_results.csv,Original result table; original source directions retained unless otherwise identified
+Legacy audit,strengthening_hormone_ld_pairs.csv,Original result table; original source directions retained unless otherwise identified
+Legacy audit,strengthening_hormone_ld_pruned_instruments.csv,Original result table; original source directions retained unless otherwise identified
+Legacy audit,strengthening_hormone_ld_selection_audit.csv,Original result table; original source directions retained unless otherwise identified
+Legacy audit,strengthening_human_pituitary_donor_coverage.csv,Original result table; original source directions retained unless otherwise identified
+Legacy audit,strengthening_pituitary_leave_one_study_out.csv,Original result table; original source directions retained unless otherwise identified
+Legacy audit,strengthening_single_cell_donor_contrasts.csv,Original result table; original source directions retained unless otherwise identified
+Legacy audit,strengthening_single_cell_donor_tests.csv,Original result table; original source directions retained unless otherwise identified
+Legacy audit,strengthening_single_cell_human_celltype_expression.csv,Original result table; original source directions retained unless otherwise identified
+Legacy audit,Table1_discovery_proteins.csv,Original result table; original source directions retained unless otherwise identified
+S13,S13_empirical_variant_contributions.csv,Full two-candidate contributions for every empirical scenario returned cluster
+S13,S13_HyPr_empirical_null_Z_correlation.csv,Empirical null-region sensitivity input or design; not phenotypic correlation or measured overlap
+S13,S13_HyPr_empirical_null_Z_correlation_P1e5.csv,Empirical null-region sensitivity input or design; not phenotypic correlation or measured overlap
+S13,S13_HyPr_empirical_null_Z_design.json,Empirical null-region sensitivity input or design; not phenotypic correlation or measured overlap
+S13,S13_HyPr_nonassociated_region_inventory.csv,Empirical null-region sensitivity input or design; not phenotypic correlation or measured overlap
+S13,S13_HyPr_empirical_matrix_QC.csv,Empirical null-region sensitivity input or design; not phenotypic correlation or measured overlap
+S13,S13_LDSC_effective_error_correlation.csv,"LDSC intercept proxy, not genetic S supplied as trait correlation"
+S13,S13_LDSC_error_correlation_qc.csv,"LDSC intercept proxy, not genetic S supplied as trait correlation"
+S17,S17_S.csv,"Complete genome-wide covariance, sampling covariance, intercept or effective-sample input"
+S17,S17_V.csv,"Complete genome-wide covariance, sampling covariance, intercept or effective-sample input"
+S17,S17_I.csv,"Complete genome-wide covariance, sampling covariance, intercept or effective-sample input"
+S17,S17_N.csv,"Complete genome-wide covariance, sampling covariance, intercept or effective-sample input"
+S17,S17_S_Stand.csv,"Complete genome-wide covariance, sampling covariance, intercept or effective-sample input"
+S17,S17_V_Stand.csv,"Complete genome-wide covariance, sampling covariance, intercept or effective-sample input"
+S17,S17_sample_size_design.csv,"Complete genome-wide covariance, sampling covariance, intercept or effective-sample input"
+S17,S17_LDSC_univariate_full.csv,"Full SEM and LDSC audit, standardized loadings/SE and residuals included"
+S17,S17_LDSC_genetic_correlations_full.csv,"Full SEM and LDSC audit, standardized loadings/SE and residuals included"
+S17,S17_SEM_all_model_parameters.csv,"Full SEM and LDSC audit, standardized loadings/SE and residuals included"
+S17,S17_SEM_model_fit_admissibility.csv,"Full SEM and LDSC audit, standardized loadings/SE and residuals included"
+S17,S17_allele_orientation_audit.csv,"Full SEM and LDSC audit, standardized loadings/SE and residuals included"
+S17,S17_two_variant_LD_C_A.csv,"Full SEM and LDSC audit, standardized loadings/SE and residuals included"
+S17,S17_SEM_two_snps_C_A.csv,"Full SEM and LDSC audit, standardized loadings/SE and residuals included"
+S17,S17_six_diagnosis_loadings_and_residuals.csv,Six-diagnosis standardized-genotype loadings with supplied SE and unstandardized residual variance/SE; factor variance fixed at one
+S18,S18_SEM_model_QSNP_C_A.csv,"All Q_SNP models, nominal and 12-test sensitivity, invalid or boundary fits retained"
+S18,S18_SEM_boundary_QSNP_C_A.csv,"All Q_SNP models, nominal and 12-test sensitivity, invalid or boundary fits retained"
+S18,S18_SEM_boundary_fit.csv,"All Q_SNP models, nominal and 12-test sensitivity, invalid or boundary fits retained"
+S18,S18_SEM_boundary_parameters.csv,"All Q_SNP models, nominal and 12-test sensitivity, invalid or boundary fits retained"
+S18,S18_five_trait_five_factor_fit.csv,Literature-structure five-trait sensitivity using later-release FinnGen R12 other menopausal disorders; not an exact independent replication
+S18,S18_five_trait_five_factor_parameters.csv,Literature-structure five-trait sensitivity using later-release FinnGen R12 other menopausal disorders; not an exact independent replication
+S18,S18_five_trait_five_QSNP_C_A.csv,Literature-structure five-trait sensitivity using later-release FinnGen R12 other menopausal disorders; not an exact independent replication
+S18,S18_five_trait_five_LDSC_univariate.csv,Literature-structure five-trait sensitivity using later-release FinnGen R12 other menopausal disorders; not an exact independent replication
+S18,S18_five_trait_five_S.csv,Literature-structure five-trait sensitivity using later-release FinnGen R12 other menopausal disorders; not an exact independent replication
+S18,S18_five_trait_five_V.csv,Literature-structure five-trait sensitivity using later-release FinnGen R12 other menopausal disorders; not an exact independent replication
+S18,S18_five_trait_five_I.csv,Literature-structure five-trait sensitivity using later-release FinnGen R12 other menopausal disorders; not an exact independent replication
+S18,S18_five_trait_five_N.csv,Literature-structure five-trait sensitivity using later-release FinnGen R12 other menopausal disorders; not an exact independent replication
+S18,S18_five_trait_five_two_snps_C_A.csv,Literature-structure five-trait sensitivity using later-release FinnGen R12 other menopausal disorders; not an exact independent replication
+S18,S18_five_trait_MenopausalSymptoms_FinnGenR12_qc.json,Literature-structure five-trait sensitivity using later-release FinnGen R12 other menopausal disorders; not an exact independent replication
+S19,S19_joint_direct_paths_C_A.csv,"Exploratory selected direct paths, harmonized C/A orientation"
+S19,S19_all_screened_direct_paths_C_A.csv,"All 12 screened paths, native source direction retained in explicitly named columns; fitted direction C/A"
+S20,S20_KARMA_complete_candidate_comparisons.csv,All nominated KARMA candidate comparisons; normalization scale distinct from UKB
+S21,S21_BBJ_independent_sentinel_validation.csv,Complete eight-test BBJ family including null disease comparisons
+S21,S21_BBJ_cross_ancestry_ABF.csv,All BBJ cross-ancestry ABF hypotheses under both priors
+S22,S22_finngen_r12_full_phewas.csv,"Complete phenome denominator and all results, classified reproductive and other/unclassified"
+S22,S22_finngen_r12_phewas_summary.csv,"Complete phenome denominator and all results, classified reproductive and other/unclassified"
+S22,S22_finngen_r12_phewas_denominator.csv,"Complete phenome denominator and all results, classified reproductive and other/unclassified"
+S22,S22_two_variant_phewas_concordance.csv,"Complete phenome denominator and all results, classified reproductive and other/unclassified"
+S23,S23_ATAC_donor_pseudobulk.csv,Donor-level accessibility and one-donor multiome context; missing called peaks remain missing
+S23,S23_ATAC_donor_specificity_tests.csv,Donor-level accessibility and one-donor multiome context; missing called peaks remain missing
+S23,S23_ATAC_local_peaks.csv,Donor-level accessibility and one-donor multiome context; missing called peaks remain missing
+S23,S23_atac_analysis_design.json,Donor-level accessibility and one-donor multiome context; missing called peaks remain missing
+S23,S23_multiome_depth_adjusted_associations.csv,Donor-level accessibility and one-donor multiome context; missing called peaks remain missing
+S23,S23_multiome_local_associations.csv,Donor-level accessibility and one-donor multiome context; missing called peaks remain missing
+S23,S23_multiome_RNA_cluster_annotations.csv,Donor-level accessibility and one-donor multiome context; missing called peaks remain missing
+S24,S24_all_motif_predictions.csv,All scanned motif profiles and both alleles; computational annotation
+S25,S25_ancestry_susie_summary.csv,All ancestry-specific fits including no-credible-set outcomes; native allele LD table clearly labelled
+S25,S25_ancestry_susie_credible_sets.csv,All ancestry-specific fits including no-credible-set outcomes; native allele LD table clearly labelled
+S25,S25_finemapping_dataset_design.csv,All ancestry-specific fits including no-credible-set outcomes; native allele LD table clearly labelled
+S25,S25_two_variant_ancestry_LD.csv,All ancestry-specific fits including no-credible-set outcomes; native allele LD table clearly labelled
+S26,S26_cross_platform_evidence.csv,Published cross-platform evidence including FSHB-subunit nulls; missing effect orientation not imputed
+S27,S27_mvmr_conditional_strength.csv,"Complete MVMR weak-instrument, Q_A, LD and covariance sensitivity results"
+S27,S27_mvmr_estimates.csv,"Complete MVMR weak-instrument, Q_A, LD and covariance sensitivity results"
+S27,S27_mvmr_exposure_matrix.csv,"Complete MVMR weak-instrument, Q_A, LD and covariance sensitivity results"
+S27,S27_mvmr_leave_one_out.csv,"Complete MVMR weak-instrument, Q_A, LD and covariance sensitivity results"
+S27,S27_mvmr_QA_sensitivity.csv,"Complete MVMR weak-instrument, Q_A, LD and covariance sensitivity results"
+S27,S27_mvmr_union_ld_audit.csv,"Complete MVMR weak-instrument, Q_A, LD and covariance sensitivity results"
+S28,S28_Day2015_PCOS_all_arms_A.csv,"Independent published PCOS sentinel evidence, full clinical arms, and explicit audits rejecting partially overlapping resources"
+S28,S28_Day2015_cohort_audit.json,"Independent published PCOS sentinel evidence, full clinical arms, and explicit audits rejecting partially overlapping resources"
+S28,S28_Independent_direction_PCOS_and_all_BBJ.csv,"Independent published PCOS sentinel evidence, full clinical arms, and explicit audits rejecting partially overlapping resources"
+S28,S28_Day2018_two_candidates_PARTLY_OVERLAPPING.csv,"Independent published PCOS sentinel evidence, full clinical arms, and explicit audits rejecting partially overlapping resources"
+S28,S28_PCOS2025_independence_audit.json,"Independent published PCOS sentinel evidence, full clinical arms, and explicit audits rejecting partially overlapping resources"
+S28,S28_PCOS2025_ST14_candidate_rows_NATIVE_ORIENTATION.csv,"Independent published PCOS sentinel evidence, full clinical arms, and explicit audits rejecting partially overlapping resources"
+S29,S29_all_33_diseases_per_rs11031006_A.csv,"Complete bidirectional-axis analysis, including null, overlapping, quantitative and leave-one-diagnosis-out results"
+S29,S29_primary_group_contrast_GLS.csv,"Complete bidirectional-axis analysis, including null, overlapping, quantitative and leave-one-diagnosis-out results"
+S29,S29_grouped_random_effects_descriptive.csv,"Complete bidirectional-axis analysis, including null, overlapping, quantitative and leave-one-diagnosis-out results"
+S29,S29_group_contrast_leave_one_disease_out.csv,"Complete bidirectional-axis analysis, including null, overlapping, quantitative and leave-one-diagnosis-out results"
+S29,S29_extended_direction_spectrum_per_A.csv,"Complete bidirectional-axis analysis, including null, overlapping, quantitative and leave-one-diagnosis-out results"
+S29,S29_extended_group_contrast_secondary.csv,"Complete bidirectional-axis analysis, including null, overlapping, quantitative and leave-one-diagnosis-out results"
+S29,S29_PCOS_external_evidence_per_A.csv,"Complete bidirectional-axis analysis, including null, overlapping, quantitative and leave-one-diagnosis-out results"
+S29,S29_PCOS_diagnostic_criteria_overlap_sensitivity.csv,"Complete bidirectional-axis analysis, including null, overlapping, quantitative and leave-one-diagnosis-out results"
+S29,S29_external_opposite_direction_contrasts.csv,"Complete bidirectional-axis analysis, including null, overlapping, quantitative and leave-one-diagnosis-out results"
+S29,S29_tier1_external_disease_evidence.csv,"Complete bidirectional-axis analysis, including null, overlapping, quantitative and leave-one-diagnosis-out results"
+S29,S29_tier2_amenorrhea_oligomenorrhea_anovulation.csv,"Complete bidirectional-axis analysis, including null, overlapping, quantitative and leave-one-diagnosis-out results"
+S29,S29_tier3_quantitative_triangulation.csv,"Complete bidirectional-axis analysis, including null, overlapping, quantitative and leave-one-diagnosis-out results"
+S29,S29_random_effects_group_meta_regression.csv,"Primary REML disease-group meta-regression with model-based, Knapp-Hartung and modified Knapp-Hartung inference"
+S29,S29_random_effects_group_meta_regression_LOO.csv,"Leave-one-diagnosis-out REML meta-regression with modified Knapp-Hartung inference"
+S28,S28_Chinese_PCOS_rs11031006_allele_and_source_audit.csv,"Chinese PCOS native allele, raw beta/SE/P, reciprocal alignment, checksum, unreleased fields and cohort composition"
+S28,S28_PCOS_cross_ancestry_heterogeneity_no_pooling.csv,"European, Chinese and Korean per-A estimates with heterogeneity testing and no pooled effect"
+S28,S28_PCOS_cross_ancestry_pairwise_effect_differences.csv,"Pairwise European, Chinese and Korean log-odds differences"
+S30,S30_clinical_infertility_subtypes_rs11031006_A.csv,"Five European female-infertility subtype sentinel estimates aligned to rs11031006-A"
+S30,S30_clinical_infertility_subtype_pairwise_heterogeneity.csv,"Anovulatory-versus-other subtype effect differences across assumed sampling correlations"
+S30,S30_clinical_infertility_subtype_coloc_prior_sensitivity.csv,"FSHB protein and infertility-subtype single-signal colocalization across three shared priors"
+S30,S30_clinical_infertility_subtype_coloc_top_variants.csv,"Top shared-variant posterior contributions for each infertility subtype"
+S31,S31_pcos_diagnostic_criteria_effects.csv,"NIH, non-NIH Rotterdam, clinical, self-reported and combined PCOS effects aligned to the rs11031006-A phase"
+S32,S32_pcos_diagnostic_heterogeneity.csv,"Official diagnostic-definition Cochran Q and I-squared for the FSHB proxy"
+S33,S33_pcos_bmi_stratified_effects.csv,"Lean, overweight and obese PCOS sentinel/proxy effects aligned to A/C"
+S34,S34_pcos_bmi_direct_contrasts.csv,"Direct BMI-stratum beta-difference tests"
+S35,S35_pcos_bmi_heterogeneity.csv,"Cochran Q tests across BMI strata"
+S36,S36_pcos_bmi_adjusted_comparison.csv,"Age-only versus age-and-BMI-adjusted FSHB proxy effects"
+S37,S37_reproductive_life_course_axis.csv,"Menopause, twinning, parity, first birth and ovarian-failure life-course evidence"
+S38,S38_assisted_reproduction_data_gap.csv,"Prespecified ovarian-stimulation outcomes and locus-specific individual-data requirements"
+S39,S39_disease_severity_medical_outcomes.csv,"FinnGen severity/treatment null results and unavailable disease-specific endpoints"
+S40,S40_clinical_stratified_coloc_availability.csv,"Availability audit for BMI- and diagnostic-stratified regional colocalization"
+S43,S43_delta_method_all_53498_tests.tsv.gz,"All 53,498 screening tests with first-order delta-method standard errors and recomputed global BH-FDR"
+S43,S43_delta_method_discovery_comparison.csv,"Primary or delta-method discoveries with side-by-side standard errors and FDR values"
+S43,S43_delta_method_summary.csv,"Aggregate discovery counts and standard-error inflation under the delta-method sensitivity"
+S44,S44_donor_one_and_two_sided_tests.csv,"Donor-level Wilcoxon tests with one-sided and two-sided P values and the two-sided 13-test FDR family"
+S45,S45_core_instrument_strength.csv,"Core rs11031006-A protein effects, F statistics and approximate single-variant partial R-squared"
+S46,S46_data_source_analysis_overlap_matrix.csv,"Data-source by analysis matrix documenting participant and cohort reuse and its interpretive consequence"
+S47,S47_LD_reference_matching_audit.csv,"Study ancestry, LD-reference sample, variant overlap and mismatch limitations for regional analyses"

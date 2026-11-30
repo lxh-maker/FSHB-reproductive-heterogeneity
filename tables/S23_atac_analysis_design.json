@@ -1,0 +1,16 @@
+{
+  "n_donors": 6,
+  "reference_donor": "HF1; not additional donor",
+  "annotation": "RNA clusters excluding FSHB; ATAC label transfer excludes entire FSHB +/-100kb region",
+  "classifier_tiles": 15000,
+  "minimum_vote_confidence": 0.8,
+  "distance_threshold_reference_99pct": 7.778819192670611,
+  "FSHB_TSS_GRCh38": 30231014,
+  "limitations": [
+    "No donor genotype",
+    "No allele-specific accessibility",
+    "ATAC identities are predicted, not original author annotations",
+    "Peak matrices do not permit raw fragment TSS enrichment QC",
+    "Enhancer-promoter association is not a physical chromatin interaction"
+  ]
+}

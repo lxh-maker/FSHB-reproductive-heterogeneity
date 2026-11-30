@@ -1,0 +1,7 @@
+endpoint,source,variant,effect_scale,beta_per_A_or_phase_proxy,se,or_or_ratio,ci_low,ci_high,p,evidence_tier
+Age at natural menopause,Moolhuijsen et al. 2026 locus lookup,rs11031005-C proxy,years,0.1999,0.0171,,0.166384,0.23341599999999998,2.08e-31,external sentinel lookup
+Spontaneous dizygotic twinning: discovery,Mbarek et al. 2016,rs11031006-A (reciprocal of published G effect),odds ratio,-0.34358970439007686,0.04352691760988861,0.7092198581560284,0.6535947712418301,0.7751937984496123,1.54e-09,independent external disease/trait GWAS
+Spontaneous dizygotic twinning: Iceland replication,Mbarek et al. 2016,rs11031006-A (reciprocal of published G effect),odds ratio,-0.131028262406404,0.03586274250540544,0.8771929824561404,0.819672131147541,0.9433962264150942,0.003,independent external replication
+Number of children,Mbarek et al. 2016 deCODE women,rs11031006-A (reciprocal of published G effect),multiplicative count ratio,-0.013902905168991434,,0.9861932938856016,,,0.03,external nominal sentinel association
+Age at first child,Mbarek et al. 2016 deCODE women,rs11031006-A (sign-reversed from published G effect),years,0.2,0.05714285714285715,,0.086,0.31,0.00053,external sentinel association
+Twin gestation,FinnGen R12 full PheWAS,rs11031006-A,log odds,-0.133618,0.0319858,0.874924221827979,0.821757312323803,0.9315309793552066,2.9482886462954152e-05,partly overlapping biobank support

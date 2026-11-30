@@ -1,0 +1,34 @@
+outcome_accession,outcome_trait,outcome_group,outcome_cases,outcome_controls,tested_targets,tested_pairs
+GCST90454204,Leiomyoma of uterus,uterine_structural,51378,243913,1624,1624
+GCST90454205,Polycystic ovarian syndrome,ovarian_endocrine,5171,283185,1624,1624
+GCST90454207,Salpingitis and oophoritis,pelvic_inflammatory,14027,274167,1624,1624
+GCST90454208,Inflammatory disease of uterus except cervix,pelvic_inflammatory,8808,278004,1624,1624
+GCST90454209,Inflammatory disease of cervix uteri,pelvic_inflammatory,26831,258219,1624,1624
+GCST90454210,Other female pelvic inflammatory diseases,pelvic_inflammatory,7136,280539,1624,1624
+GCST90454211,Diseases of Bartholin gland,pelvic_inflammatory,2170,282186,1624,1624
+GCST90454212,Other inflammation of vagina and vulva,pelvic_inflammatory,48213,236048,1624,1624
+GCST90454213,Endometriosis,endometrial_disorder,19588,213669,1624,1624
+GCST90454214,Female genital prolapse,pelvic_floor,21385,213236,1530,1530
+GCST90454215,Ovarian cyst including follicular corpus luteum and other cysts,ovarian_structural,32208,199850,1624,1624
+GCST90454216,Polyp of female genital tract,uterine_structural,25100,207193,1624,1624
+GCST90454217,Erosion and ectropion of cervix uteri,cervical_disorder,14226,207659,1624,1624
+GCST90454218,Dysplasia of cervix uteri,cervical_disorder,21126,206472,1624,1624
+GCST90454219,Amenorrhea including primary secondary and unspecified,menstrual_endocrine,8884,214040,1624,1624
+GCST90454220,Oligomenorrhea including primary secondary and unspecified,menstrual_endocrine,7569,214465,1624,1624
+GCST90454221,Excessive frequent and irregular menstruation,menstrual_bleeding,60359,189515,1624,1624
+GCST90454223,Female infertility associated with anovulation,infertility,4887,218056,1624,1624
+GCST90454224,Female infertility of tubal origin,infertility,3198,219157,1624,1624
+GCST90454225,Female infertility of other origin,infertility,13289,216463,1624,1624
+GCST90454227,Ectopic pregnancy,pregnancy_loss,7070,248810,1624,1624
+GCST90454229,Other abnormal products of conception,pregnancy_loss,15752,244535,1624,1624
+GCST90454230,Spontaneous abortion,pregnancy_loss,18171,246537,1624,1624
+GCST90454231,Gestational oedema and proteinuria without hypertension,hypertensive_pregnancy,4962,284647,1624,1624
+GCST90454232,Gestational hypertension,hypertensive_pregnancy,9071,284968,1624,1624
+GCST90454233,Pre-eclampsia,hypertensive_pregnancy,6643,286099,1624,1624
+GCST90454235,Haemorrhage in early pregnancy,pregnancy_bleeding,15087,269316,1624,1624
+GCST90454236,Diabetes mellitus arising in pregnancy,metabolic_pregnancy,12224,288329,1624,1624
+GCST90454237,Liver disorders in pregnancy childbirth and puerperium,hepatic_pregnancy,2753,297800,1624,1624
+GCST90454238,Premature rupture of membranes,parturition_placental,13342,261265,1624,1624
+GCST90454241,Prolonged pregnancy,parturition_placental,5892,266812,1624,1624
+GCST90454242,Preterm labor and delivery,parturition_placental,10968,259753,1624,1624
+GCST90454243,Retained placenta and membranes without haemorrhage,parturition_placental,3989,261573,1624,1624

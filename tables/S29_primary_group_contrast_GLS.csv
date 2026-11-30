@@ -1,0 +1,3 @@
+protective_group_mean,ovulatory_minus_protective,ovulatory_group_mean,contrast_se,contrast_z,contrast_p,within_group_Q,within_group_Q_df,within_group_Q_p,model,group_definition
+-0.12329072825386667,0.2527207256961067,0.12942999744224004,0.018279525849229643,13.825343599202665,1.792544984279261e-43,38.390340428638844,4,9.308742451610396e-08,LDSC-intercept correlation proxy,post-hoc: leiomyoma/endometriosis/cyst vs PCOS/amenorrhea/oligomenorrhea
+-0.1295662182548387,0.2560880265885007,0.12652180833366203,0.016396647968850354,15.618315833517054,5.462963397699149e-55,33.21162641649668,4,1.0810431916670535e-06,independence sensitivity,post-hoc: leiomyoma/endometriosis/cyst vs PCOS/amenorrhea/oligomenorrhea

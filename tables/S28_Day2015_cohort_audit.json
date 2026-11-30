@@ -1,0 +1,17 @@
+{
+  "source_DOI": "10.1038/ncomms9464",
+  "source_PMC": "PMC4598835",
+  "table_allele_definition": "PCOS, polycystic ovary syndrome; SNP, single-nucleotide polymorphism. * Effect allele (risk increasing)/other allele/effect allele frequency. \u2020 The two follow-up arms contain some overlapping cases (that is, some cases satisfy both clinical criteria); however, only unique cases were used in the combined meta-analysis. \u2021 Reported locus ( R 2  0.47). \u00a7 Reported locus ( R 2  0.08). || Reported locus ( R 2  0.40). \u00b6 Reported locus ( R 2  0.02).",
+  "cohorts": [
+    "23andMe",
+    "deCODE",
+    "Rotterdam",
+    "Boston"
+  ],
+  "source_methods": {
+    "Discovery phase": "Discovery phase Genome-wide SNP data were available on 5,184 women of White European ancestry with self-reported PCOS and 82,759 controls from the 23andMe study (see  Supplementary Table 1  and  Supplementary Note  for details of the 23andMe study). Imputation was performed against the 1000 Genomes reference (March 2012 v3 release), yielding \u223c9\u2009M variants that passed imputation and minor allele frequency criteria. A logistic regression model adjusting for age- and study-specific principal components was performed assuming an additive allelic model including covariates for age and the top five principal components to account for residual population structure. Test statistics were further adjusted for the observed  \u03bb -value 1.041. 23andMe participants provided informed consent to take part in this research under a protocol approved by Ethical and Independent Review Services, an accredited institutional review board.",
+    "Follow-up studies": "Follow-up studies From our discovery GWAS phase results, we selected for follow-up in additional studies: (a) all signals that showed at least suggestive associations ( P <1 \u00d7 10 \u22126 ) with PCOS ( N =5 signals, where a signal is defined by the most significant SNP within a 1-Mb window;  Table 1 ); (b) all possible signals for PCOS ( P <1 \u00d7 10 \u22125 ) located within 500\u2009kb of signals previously reported in Han Chinese ( N =3 signals; in/near  YAP1 ,  THADA  and  DENND1A ); and (c) possible signals for PCOS near to biological candidate genes ( N =2 signals; in/near  ERBB2/HER2  and  FSHB ). Follow-up was performed in three independent studies of clinically validated PCOS cases and control women: deCODE, Rotterdam and Boston (see  Supplementary Table 1  and  Supplementary Note  for details and parameters of follow-up studies). Separate follow-up analyses were performed using PCOS case definitions either by Rotterdam 2003 criteria 1  (1,875 cases from Rotterdam and deCODE) or by NIH criteria 2  (861 cases from Boston and deCODE). Final association test statistics were produced from a combined meta-analysis of 7,229 cases and 181,645 controls across non-overlapping discovery and follow-up (2,045 cases and 98,886 controls) samples; as the two PCOS groups in deCODE include overlapping cases, only deCODE cases defined by NIH criteria were included in this combined meta-analysis. The follow-up studies were approved by local research ethics committees and all participants provided informed consent."
+  },
+  "comparison": "External source GWAS association lookup, not a new GWAS or newly discovered PCOS association. Published combined comparison is used once.",
+  "sample_overlap_assessment": "Expected zero with primary EstBB/FinnGen sources by named-cohort provenance; participant identifiers unavailable."
+}

@@ -1,0 +1,13 @@
+data_source,analyses,participants_or_cohorts,overlap_with_primary_components,interpretive_consequence
+UKB-PPP discovery,"Protein exposure, regional protein statistics","UK Biobank; 34,557 mixed-sex participants",Reference exposure,Not a reproductive-age or cycle-specific sample
+EstBB + FinnGen R7,33-outcome screen; regional analyses; Genomic SEM,Estonian Biobank and FinnGen R7,No known participant overlap with UKB-PPP; outcomes share contributing cohorts with one another,Shared cohorts and phenotype correlation affect cross-outcome dependence
+UKB-PPP nonoverlapping subset,Protein replication,"UK Biobank; 17,806 participants nonoverlapping with discovery subset",No participant overlap with UKB-PPP discovery subset,Same biobank and Olink platform
+KARMA,External protein comparison,Independent female cohort,No known overlap with UKB-PPP or EstBB-FinnGen,Same Olink technology; variant N differs from cohort N
+BBJ-only,External endometriosis and fibroid sentinel comparison,Biobank Japan,External to EstBB-FinnGen and UKB-PPP,Reused within broader Asian follow-up and counted once
+European PCOS 2015,Opposite-direction disease comparison,23andMe and clinical PCOS cohorts,"No EstBB, FinnGen, UKB or BBJ contribution documented",Core independent PCOS comparison
+Chinese PCOS 2025,Cross-ancestry PCOS comparison,Four Chinese cohorts,No known EstBB-FinnGen or UKB-PPP overlap,Ancestry and diagnostic differences; not pooled across ancestry
+Korean PCOS,Cross-ancestry PCOS comparison,Korean case-control study,No known overlap with discovery cohorts,Small study; nominal support
+FinnGen R12,Later-release validation and PheWAS,FinnGen R12,Substantial cohort overlap with discovery FinnGen R7,"Later release, not independent replication"
+Female infertility meta-analysis,Subtype sentinel tests and colocalization,"Includes UKB, EstBB and FinnGen",Overlaps UKB-PPP exposure and EstBB-FinnGen discovery outcomes,Supportive etiologic decomposition only
+UKB/EGCUT life-course GWAS,"Cycle, menopause and reproductive timing triangulation",UK Biobank and/or EGCUT depending on source,Potential overlap with UKB-PPP and EstBB,Post-hoc quantitative-trait triangulation
+Hormone GWAS,Endocrine pathway MR,Source-specific female European GWASs,Participant overlap not consistently quantifiable,Exploratory pathway analysis; not mediation

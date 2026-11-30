@@ -1,0 +1,12 @@
+{
+  "source": "analysis_cache\\direction_axis_v5\\finngen_R12_N14_MENOPAUSOT.gz",
+  "cases": 24386,
+  "controls": 130160,
+  "N_effective": 82152.41442677261,
+  "n_raw": 21305206,
+  "n_hm3": 1181058,
+  "n_retained": 1154076,
+  "INFO": "not present",
+  "filters": "HapMap3 weights; MAF>=0.01; nonambiguous SNV; MHC excluded",
+  "interpretation": "later-release, partly overlapping literature-structure sensitivity"
+}

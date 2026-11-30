@@ -1,0 +1,6 @@
+study,trait,rsid,effect_allele,OR,CI_lower,CI_upper,P,cases,controls,evidence,source_DOI
+Day2015 combined,PCOS,rs11031006,A,1.16,1.11,1.22,1.3e-09,7229,181645,Published independent sentinel association; rounded OR/CI,10.1038/ncomms9464
+BBJ only,Endometriosis,rs11031006,A,0.7334469562242892,0.5912005376068679,0.9099187219487829,0.0065,1786,80975,Direct BBJ-only lookup; rounded beta/SE; includes all four prespecified diagnoses,10.1038/s41588-021-00931-x
+BBJ only,Ovarian cyst,rs11031006,A,0.9714164644666048,0.8191238381723347,1.1520235445012954,0.74,2896,79865,Direct BBJ-only lookup; rounded beta/SE; includes all four prespecified diagnoses,10.1038/s41588-021-00931-x
+BBJ only,Uterine fibroid,rs11031006,A,0.8187307530779818,0.7496116549148257,0.8942230842339346,9.3e-06,14475,65733,Direct BBJ-only lookup; rounded beta/SE; includes all four prespecified diagnoses,10.1038/s41588-021-00931-x
+BBJ only,Uterine prolapse,rs11031006,A,1.1735108709918103,0.7624639883570975,1.806154500887698,0.47,423,82338,Direct BBJ-only lookup; rounded beta/SE; includes all four prespecified diagnoses,10.1038/s41588-021-00931-x

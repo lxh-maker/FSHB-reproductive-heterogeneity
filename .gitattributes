@@ -1,0 +1,13 @@
+*.csv text eol=lf whitespace=-trailing-space
+*.tsv text eol=lf
+*.md text eol=lf
+*.py text eol=lf whitespace=-blank-at-eof
+*.R text eol=lf whitespace=-blank-at-eof
+*.ps1 text eol=crlf
+*.json text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+*.png binary
+*.pdf binary
+*.svg binary
+*.gz binary

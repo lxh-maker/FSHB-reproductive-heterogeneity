@@ -1,0 +1,10 @@
+donor_id,sex,study,disease_status,n_cells,gonadotrophs
+HF_____35263594,F,"Zhang et al., 2022",Normal,4366,478
+HM_____35263594,M,"Zhang et al., 2022",Normal,8058,458
+P1N_____38167466,M,"Yan et al., 2024",AdjacentDisease,1756,86
+P25N_____38167466,M,"Yan et al., 2024",Normal,2052,87
+P26N_____38167466,F,"Yan et al., 2024",Normal,693,29
+P8N_____38167466,M,"Yan et al., 2024",AdjacentDisease,476,17
+p2_____36001971,M,"Asuze et al., 2022",AdjacentDisease,5057,511
+p3_____36001971,F,"Asuze et al., 2022",AdjacentDisease,3722,301
+p4_____36001971,F,"Asuze et al., 2022",AdjacentDisease,2150,23

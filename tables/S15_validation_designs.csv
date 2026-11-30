@@ -1,0 +1,8 @@
+comparison,exposure_cohorts,outcome_cohorts,overlap,interpretation
+UKB PPP discovery vs 33 primary outcomes,UKB PPP EUR,EstBB + FinnGen R7,No shared source cohort; expected 0 by design,Primary two-sample locus screen; exact participant IDs unavailable
+Protein discovery vs protein replication,"UKB PPP discovery 34,557","UKB PPP replication 17,806",Source publication specifies nonoverlapping subsets,Independent participants; same biobank and Olink platform
+Primary outcomes vs FinnGen R12,EstBB + FinnGen R7,FinnGen R12,Shared FinnGen cohort; exact overlap not recoverable,"Later-release comparison, not independent replication"
+Hormone stage 1 vs protein discovery,UKB PPP,Hormone GWAS includes UKB and other cohorts,Possible UKB participant overlap; exact counts unknown,Do not treat first-stage ratios as identified protein-to-hormone causal effects
+Hormone stage 1 vs stage 2 coefficient covariance,Same hormone source GWAS,EstBB + FinnGen reproductive GWAS,Unknown cross-estimate covariance,rho scenarios only; no mediated fractions
+EUR protein discovery vs Asian/African fibroid lookup,UKB PPP EUR,Ancestry-specific multi-cohort fibroid meta-analysis including ancestry-specific UKB,No overlap expected across distinct ancestry strata; no IDs to verify,"Cross-ancestry outcome concordance, not independent mechanistic replication"
+Ancestry-matched protein vs Asian/African fibroid outcomes,UKB PPP EAS/CSA/AFR small subsets,Asian/African fibroid meta-analysis may include corresponding UKB strata,Potential source-cohort overlap; participant fraction unknown,Partially matched sensitivity; not fully independent external-cohort MR

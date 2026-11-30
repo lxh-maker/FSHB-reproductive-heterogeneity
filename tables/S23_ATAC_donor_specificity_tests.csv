@@ -1,0 +1,5 @@
+target,n_donors,n_positive,median_log2_fold,p_one_sided
+FSHB_promoter,3,3,2.5680861,0.125
+enhancer_union,2,2,0.758515615,0.25
+rs11031005,2,2,0.758515615,0.25
+rs11031006,2,2,0.758515615,0.25

@@ -1,0 +1,17 @@
+difference,SE,Z,P,rho_assumed,comparison,covariance_note
+0.1762,0.04399965908958841,4.00457648185947,6.212868844105942e-05,-0.5,anovulatory minus anatomical,rho is a sensitivity parameter because cross-GWAS sampling covariance is unavailable
+0.1762,0.035934662931492764,4.903343613822523,9.421895789879681e-07,0.0,anovulatory minus anatomical,rho is a sensitivity parameter because cross-GWAS sampling covariance is unavailable
+0.1762,0.031128202646474788,5.660461736294765,1.509662478769674e-08,0.25,anovulatory minus anatomical,rho is a sensitivity parameter because cross-GWAS sampling covariance is unavailable
+0.1762,0.02542892054334985,6.929118351666708,4.234714230206712e-12,0.5,anovulatory minus anatomical,rho is a sensitivity parameter because cross-GWAS sampling covariance is unavailable
+0.1025,0.031373077630350514,3.2671324505582087,0.0010864283812482818,-0.5,anovulatory minus all-cause,rho is a sensitivity parameter because cross-GWAS sampling covariance is unavailable
+0.1025,0.026878430013674535,3.813466781648058,0.00013703095113267943,0.0,anovulatory minus all-cause,rho is a sensitivity parameter because cross-GWAS sampling covariance is unavailable
+0.1025,0.024321595342411236,4.214361704360063,2.5048558017421565e-05,0.25,anovulatory minus all-cause,rho is a sensitivity parameter because cross-GWAS sampling covariance is unavailable
+0.1025,0.021462292515013394,4.775817864205269,1.7897833296787641e-06,0.5,anovulatory minus all-cause,rho is a sensitivity parameter because cross-GWAS sampling covariance is unavailable
+0.0841,0.03301651102100281,2.54721039259725,0.010858794325066116,-0.5,anovulatory minus idiopathic-exclusion,rho is a sensitivity parameter because cross-GWAS sampling covariance is unavailable
+0.0841,0.027819597409020857,3.023048779732862,0.002502419028196395,0.0,anovulatory minus idiopathic-exclusion,rho is a sensitivity parameter because cross-GWAS sampling covariance is unavailable
+0.0841,0.024816325271885036,3.3888981982065953,0.0007017405792568899,0.25,anovulatory minus idiopathic-exclusion,rho is a sensitivity parameter because cross-GWAS sampling covariance is unavailable
+0.0841,0.021395560287124988,3.930722022297686,8.469114501108232e-05,0.5,anovulatory minus idiopathic-exclusion,rho is a sensitivity parameter because cross-GWAS sampling covariance is unavailable
+0.1174,0.03911687615339446,3.0012621544630256,0.0026886298652635727,-0.5,anovulatory minus idiopathic-EHR,rho is a sensitivity parameter because cross-GWAS sampling covariance is unavailable
+0.1174,0.032035136959282694,3.664726020969343,0.0002476034969434112,0.0,anovulatory minus idiopathic-EHR,rho is a sensitivity parameter because cross-GWAS sampling covariance is unavailable
+0.1174,0.027826426288691836,4.219011050215574,2.4537624821093196e-05,0.25,anovulatory minus idiopathic-EHR,rho is a sensitivity parameter because cross-GWAS sampling covariance is unavailable
+0.1174,0.02285541511327239,5.136638272293927,2.7969657779697353e-07,0.5,anovulatory minus idiopathic-EHR,rho is a sensitivity parameter because cross-GWAS sampling covariance is unavailable

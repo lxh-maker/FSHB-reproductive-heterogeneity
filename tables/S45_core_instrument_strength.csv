@@ -1,0 +1,4 @@
+dataset,variant,effect_allele,beta,se,n,platform,independence,f_statistic,approx_partial_r2
+UKB-PPP discovery,rs11031006,A,-0.146851,0.00726083,34557,Olink,Primary exposure GWAS,409.05459851715506,0.011699289547914826
+UKB-PPP nonoverlapping replication,rs11031006,A,-0.136993,0.010467,17806,Olink,Participant-independent subset; same biobank and assay,171.29800474157597,0.009529633650379008
+KARMA women,rs11031006,A,-0.279168,0.0684347,570,Olink,External cohort; same assay technology,16.640966063599464,0.02846356487066491

@@ -1,0 +1,6 @@
+tier,trait,source,OR_A,CI_lower,CI_upper,P,interpretation
+1,PCOS,Day2015 deduplicated combined,1.16,1.11,1.22,1.3e-09,independent external disease evidence
+1,PCOS,Korean2020,1.37,1.02,1.83,0.0331,"independent cross-ancestry, nominal direction support"
+1,Endometriosis,BBJ-only,0.7334469562242892,0.5912005376068679,0.9099187219487829,0.0065,independent external disease evidence
+1,Leiomyoma,BBJ-only,0.8187307530779818,0.7496116549148257,0.8942230842339346,9.3e-06,independent external disease evidence
+1,PCOS,Zhao2025 Chinese-only meta-analysis,1.5926610180289227,1.4645063358646484,1.7320301430115204,1.564e-27,independent Chinese-only external disease evidence

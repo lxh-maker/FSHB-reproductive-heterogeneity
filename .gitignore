@@ -1,0 +1,21 @@
+# Local and temporary artifacts
+_tmp/
+__pycache__/
+*.py[cod]
+*.tmp
+*.log
+.Rhistory
+.RData
+.Rproj.user/
+
+# Outdated manuscript snapshots are not part of the public analysis repository
+FSHB_review10_revised.md
+review10_reproducibility_manifest.csv
+supplementary/Supplementary_methods_results_review10.md
+
+# Machine-specific maintenance utilities with absolute local paths
+code/cleanup_obsolete_data.ps1
+code/56_sync_strengthening.ps1
+
+# Empty extraction wrapper
+repository_release/

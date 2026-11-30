@@ -1,0 +1,5 @@
+reference,cell_subset,n_cells,relationship,spearman_r,p_descriptive,interpretation
+HF1 paired multiome (one donor),all_RNA_annotated_cells,14279,enhancer_promoter,0.056794453443245074,1.1095211902755306e-11,"cell-level exploratory association; not donor-replicated, physical looping, or allele-specific accessibility"
+HF1 paired multiome (one donor),all_RNA_annotated_cells,14279,enhancer_FSHB_RNA,0.127647526973354,6.11246761154435e-53,"cell-level exploratory association; not donor-replicated, physical looping, or allele-specific accessibility"
+HF1 paired multiome (one donor),gonadotroph,4699,enhancer_promoter,0.029073633970889055,0.04627602478920158,"cell-level exploratory association; not donor-replicated, physical looping, or allele-specific accessibility"
+HF1 paired multiome (one donor),gonadotroph,4699,enhancer_FSHB_RNA,0.05164000295503723,0.0003981536562643899,"cell-level exploratory association; not donor-replicated, physical looping, or allele-specific accessibility"

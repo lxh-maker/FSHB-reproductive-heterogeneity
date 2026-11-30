@@ -1,0 +1,9 @@
+trait,source,effect_allele,beta,SE,P,N,scale,limitation
+FSH,Day2015 deCODE women,A,-0.089,,9.2e-10,15586.0,SD,independent of EstBB/FinnGen disease GWAS; hormone source shares deCODE with Day PCOS follow-up
+LH,Day2015 deCODE women,A,0.115,,3.6e-15,17469.0,SD,same caveat
+LH/FSH ratio,Day2015 deCODE women,A,0.272,,5.94e-68,14310.0,SD,same caveat
+Menstrual cycle length,UK Biobank,A,0.16,0.01,1.1e-38,,SD of binned cycle length,reverse of reported G effect; UKB overlaps UKB-PPP
+Menstrual cycle length,EGCUT,A,0.06,0.02,0.00066,,SD of binned cycle length,reverse of reported G effect; EGCUT/EstBB provenance may overlap
+Free testosterone in PCOS,Korean2020,A carrier,,,0.00194,862.0,geometric mean comparison,case-only genotype contrast; no additive beta reported
+LH in PCOS,Korean2020,A carrier,,,0.00196,520.0,geometric mean comparison,case-only genotype contrast; no additive beta reported
+Menstrual cycles/year in PCOS,Korean2020,A carrier,,,,883.0,genotype comparison,reported null; exact coefficient unavailable

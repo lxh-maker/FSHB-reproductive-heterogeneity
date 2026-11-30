@@ -1,0 +1,10 @@
+analysis_dataset,study_source,study_ancestry,ld_reference,ld_reference_n,variants,matching_assessment,consequence
+Primary FSHB protein,UKB-PPP,Predominantly European UKB,UKB British ancestry,"~337,000",796,Broad ancestry match; reference is not the exact exposure sample,Ridge/nearPD addresses matrix conditioning only
+Primary disease outcomes,EstBB + FinnGen R7 meta-analysis,European,UKB British ancestry,"~337,000",796,Broad ancestry match; reference is not either contributing outcome cohort,Outcome RSS mismatch remained ~0.08-0.19; repair cannot remove cohort mismatch
+European sensitivity,Protein and disease regional statistics,European,1000 Genomes EUR,503,dataset-specific,Broad ancestry match; small reference,Sensitivity only; reduced LD precision
+African protein,UKB-PPP ancestry analysis,African-ancestry subset,1000 Genomes AFR,661,375,Continental approximation; per-variant N varies,Low protein power limits fine-mapping
+Central/South Asian protein,UKB-PPP ancestry analysis,CSA/SAS subset,1000 Genomes SAS,489,396,Continental approximation; mixed regional labels,No mixed-Asian fit claimed
+East Asian protein,UKB-PPP ancestry analysis,East Asian subset,1000 Genomes EAS,504,401,Broad ancestry match; very small protein N,Low protein power limits fine-mapping
+BBJ outcomes,Biobank Japan,Japanese/East Asian,1000 Genomes EAS,504,465,Continental match; reference not BBJ; webpage precision,Cross-ancestry regional ABF is sensitivity
+African fibroid,Multi-ancestry fibroid meta-analysis,African and admixed cohorts,1000 Genomes AFR,661,460,Admixture and cohort-specific LD not represented,Cannot resolve candidates reliably
+KARMA protein,KARMA,European,1000 Genomes EUR,503,440,Broad ancestry match; variable variant N,"External protein direction, not exact fine-mapping replication"

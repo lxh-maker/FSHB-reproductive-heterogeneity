@@ -1,0 +1,3 @@
+SNP,A1_source,A2_source,A1_display,A2_display,beta_sign_multiplier,UKB_LD_dosage_r_C_A,interpretation
+rs11031005,T,C,C,T,-1,0.99868888,Positive signed dosage LD supports concordant C/A orientation; this is not direct haplotype phasing.
+rs11031006,G,A,A,G,-1,0.99868888,Positive signed dosage LD supports concordant C/A orientation; this is not direct haplotype phasing.

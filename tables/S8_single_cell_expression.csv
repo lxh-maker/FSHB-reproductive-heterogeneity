@@ -1,0 +1,329 @@
+dataset,species,cell_type,gene,n_cells,n_positive,pct_positive,mean_log1p_cptt
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,B cell,FSHB,11,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,GABAergic neuron,FSHB,1,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,astrocyte,FSHB,35,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,basophil,FSHB,1,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,capillary endothelial cell,FSHB,28,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,conventional dendritic cell,FSHB,4,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,corticotroph,FSHB,10,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,endothelial cell of sinusoid,FSHB,2,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,ependymal cell,FSHB,4,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,erythroid lineage cell,FSHB,738,1,0.1355013550135501,0.0011447038564799
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,erythroid progenitor cell,FSHB,57,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,fibroblast,FSHB,4,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,gonadtroph,FSHB,4,3,75.0,1.6441524196624049
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,granulocyte monocyte progenitor cell,FSHB,27,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,hematopoietic precursor cell,FSHB,25,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,leptomeningeal cell,FSHB,5,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,lymphocyte,FSHB,113,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,macrophage,FSHB,120,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,mammotroph,FSHB,9,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,megakaryocyte progenitor cell,FSHB,9,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,monocyte,FSHB,82,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,neuroendocrine cell,FSHB,5,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,neutrophil,FSHB,897,1,0.1114827201783723,0.0014904677890172
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,oligodendrocyte,FSHB,122,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,oligodendrocyte precursor cell,FSHB,15,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,pericyte,FSHB,7,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,plasma cell,FSHB,60,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,plasmacytoid dendritic cell,FSHB,7,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,somatotroph,FSHB,19,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,thyrotroph,FSHB,9,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,unknown,FSHB,95,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,vascular associated smooth muscle cell,FSHB,1,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,B cell,CGA,11,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,GABAergic neuron,CGA,1,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,astrocyte,CGA,35,2,5.714285714285714,0.0959083266652459
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,basophil,CGA,1,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,capillary endothelial cell,CGA,28,2,7.142857142857142,0.1275063308172101
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,conventional dendritic cell,CGA,4,1,25.0,0.3459747858117739
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,corticotroph,CGA,10,5,50.0,0.6120975342978937
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,endothelial cell of sinusoid,CGA,2,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,ependymal cell,CGA,4,2,50.0,1.337439357405297
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,erythroid lineage cell,CGA,738,133,18.021680216802167,0.1588339318922798
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,erythroid progenitor cell,CGA,57,14,24.561403508771928,0.1363636076574784
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,fibroblast,CGA,4,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,gonadtroph,CGA,4,4,100.0,5.83946730949454
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,granulocyte monocyte progenitor cell,CGA,27,5,18.51851851851852,0.2064922043203512
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,hematopoietic precursor cell,CGA,25,4,16.0,0.2018986284839885
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,leptomeningeal cell,CGA,5,1,20.0,0.167696353330944
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,lymphocyte,CGA,113,5,4.424778761061947,0.0856924310379178
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,macrophage,CGA,120,12,10.0,0.167521771781842
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,mammotroph,CGA,9,6,66.66666666666666,0.9309916089728292
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,megakaryocyte progenitor cell,CGA,9,2,22.22222222222222,0.1299689339289495
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,monocyte,CGA,82,7,8.536585365853659,0.1484222426533586
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,neuroendocrine cell,CGA,5,4,80.0,3.1674367499554767
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,neutrophil,CGA,897,74,8.249721293199554,0.1511688239143125
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,oligodendrocyte,CGA,122,11,9.01639344262295,0.1420195492784623
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,oligodendrocyte precursor cell,CGA,15,2,13.333333333333334,0.2444223140174445
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,pericyte,CGA,7,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,plasma cell,CGA,60,20,33.33333333333333,0.3542837061971086
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,plasmacytoid dendritic cell,CGA,7,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,somatotroph,CGA,19,9,47.368421052631575,0.8309883749332576
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,thyrotroph,CGA,9,9,100.0,5.937571760452673
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,unknown,CGA,95,21,22.105263157894736,0.2112821138095728
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,vascular associated smooth muscle cell,CGA,1,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,B cell,GNRHR,11,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,GABAergic neuron,GNRHR,1,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,astrocyte,GNRHR,35,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,basophil,GNRHR,1,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,capillary endothelial cell,GNRHR,28,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,conventional dendritic cell,GNRHR,4,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,corticotroph,GNRHR,10,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,endothelial cell of sinusoid,GNRHR,2,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,ependymal cell,GNRHR,4,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,erythroid lineage cell,GNRHR,738,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,erythroid progenitor cell,GNRHR,57,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,fibroblast,GNRHR,4,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,gonadtroph,GNRHR,4,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,granulocyte monocyte progenitor cell,GNRHR,27,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,hematopoietic precursor cell,GNRHR,25,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,leptomeningeal cell,GNRHR,5,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,lymphocyte,GNRHR,113,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,macrophage,GNRHR,120,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,mammotroph,GNRHR,9,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,megakaryocyte progenitor cell,GNRHR,9,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,monocyte,GNRHR,82,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,neuroendocrine cell,GNRHR,5,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,neutrophil,GNRHR,897,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,oligodendrocyte,GNRHR,122,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,oligodendrocyte precursor cell,GNRHR,15,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,pericyte,GNRHR,7,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,plasma cell,GNRHR,60,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,plasmacytoid dendritic cell,GNRHR,7,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,somatotroph,GNRHR,19,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,thyrotroph,GNRHR,9,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,unknown,GNRHR,95,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,vascular associated smooth muscle cell,GNRHR,1,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,B cell,FSHR,11,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,GABAergic neuron,FSHR,1,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,astrocyte,FSHR,35,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,basophil,FSHR,1,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,capillary endothelial cell,FSHR,28,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,conventional dendritic cell,FSHR,4,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,corticotroph,FSHR,10,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,endothelial cell of sinusoid,FSHR,2,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,ependymal cell,FSHR,4,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,erythroid lineage cell,FSHR,738,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,erythroid progenitor cell,FSHR,57,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,fibroblast,FSHR,4,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,gonadtroph,FSHR,4,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,granulocyte monocyte progenitor cell,FSHR,27,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,hematopoietic precursor cell,FSHR,25,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,leptomeningeal cell,FSHR,5,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,lymphocyte,FSHR,113,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,macrophage,FSHR,120,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,mammotroph,FSHR,9,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,megakaryocyte progenitor cell,FSHR,9,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,monocyte,FSHR,82,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,neuroendocrine cell,FSHR,5,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,neutrophil,FSHR,897,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,oligodendrocyte,FSHR,122,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,oligodendrocyte precursor cell,FSHR,15,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,pericyte,FSHR,7,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,plasma cell,FSHR,60,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,plasmacytoid dendritic cell,FSHR,7,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,somatotroph,FSHR,19,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,thyrotroph,FSHR,9,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,unknown,FSHR,95,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,vascular associated smooth muscle cell,FSHR,1,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,B cell,LHCGR,11,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,GABAergic neuron,LHCGR,1,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,astrocyte,LHCGR,35,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,basophil,LHCGR,1,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,capillary endothelial cell,LHCGR,28,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,conventional dendritic cell,LHCGR,4,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,corticotroph,LHCGR,10,1,10.0,0.0392483681619066
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,endothelial cell of sinusoid,LHCGR,2,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,ependymal cell,LHCGR,4,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,erythroid lineage cell,LHCGR,738,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,erythroid progenitor cell,LHCGR,57,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,fibroblast,LHCGR,4,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,gonadtroph,LHCGR,4,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,granulocyte monocyte progenitor cell,LHCGR,27,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,hematopoietic precursor cell,LHCGR,25,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,leptomeningeal cell,LHCGR,5,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,lymphocyte,LHCGR,113,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,macrophage,LHCGR,120,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,mammotroph,LHCGR,9,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,megakaryocyte progenitor cell,LHCGR,9,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,monocyte,LHCGR,82,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,neuroendocrine cell,LHCGR,5,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,neutrophil,LHCGR,897,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,oligodendrocyte,LHCGR,122,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,oligodendrocyte precursor cell,LHCGR,15,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,pericyte,LHCGR,7,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,plasma cell,LHCGR,60,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,plasmacytoid dendritic cell,LHCGR,7,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,somatotroph,LHCGR,19,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,thyrotroph,LHCGR,9,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,unknown,LHCGR,95,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,vascular associated smooth muscle cell,LHCGR,1,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,B cell,CYP19A1,11,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,GABAergic neuron,CYP19A1,1,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,astrocyte,CYP19A1,35,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,basophil,CYP19A1,1,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,capillary endothelial cell,CYP19A1,28,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,conventional dendritic cell,CYP19A1,4,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,corticotroph,CYP19A1,10,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,endothelial cell of sinusoid,CYP19A1,2,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,ependymal cell,CYP19A1,4,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,erythroid lineage cell,CYP19A1,738,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,erythroid progenitor cell,CYP19A1,57,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,fibroblast,CYP19A1,4,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,gonadtroph,CYP19A1,4,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,granulocyte monocyte progenitor cell,CYP19A1,27,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,hematopoietic precursor cell,CYP19A1,25,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,leptomeningeal cell,CYP19A1,5,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,lymphocyte,CYP19A1,113,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,macrophage,CYP19A1,120,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,mammotroph,CYP19A1,9,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,megakaryocyte progenitor cell,CYP19A1,9,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,monocyte,CYP19A1,82,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,neuroendocrine cell,CYP19A1,5,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,neutrophil,CYP19A1,897,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,oligodendrocyte,CYP19A1,122,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,oligodendrocyte precursor cell,CYP19A1,15,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,pericyte,CYP19A1,7,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,plasma cell,CYP19A1,60,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,plasmacytoid dendritic cell,CYP19A1,7,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,somatotroph,CYP19A1,19,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,thyrotroph,CYP19A1,9,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,unknown,CYP19A1,95,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,vascular associated smooth muscle cell,CYP19A1,1,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,B cell,ESR2,11,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,GABAergic neuron,ESR2,1,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,astrocyte,ESR2,35,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,basophil,ESR2,1,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,capillary endothelial cell,ESR2,28,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,conventional dendritic cell,ESR2,4,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,corticotroph,ESR2,10,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,endothelial cell of sinusoid,ESR2,2,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,ependymal cell,ESR2,4,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,erythroid lineage cell,ESR2,738,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,erythroid progenitor cell,ESR2,57,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,fibroblast,ESR2,4,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,gonadtroph,ESR2,4,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,granulocyte monocyte progenitor cell,ESR2,27,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,hematopoietic precursor cell,ESR2,25,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,leptomeningeal cell,ESR2,5,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,lymphocyte,ESR2,113,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,macrophage,ESR2,120,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,mammotroph,ESR2,9,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,megakaryocyte progenitor cell,ESR2,9,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,monocyte,ESR2,82,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,neuroendocrine cell,ESR2,5,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,neutrophil,ESR2,897,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,oligodendrocyte,ESR2,122,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,oligodendrocyte precursor cell,ESR2,15,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,pericyte,ESR2,7,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,plasma cell,ESR2,60,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,plasmacytoid dendritic cell,ESR2,7,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,somatotroph,ESR2,19,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,thyrotroph,ESR2,9,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,unknown,ESR2,95,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,vascular associated smooth muscle cell,ESR2,1,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,B cell,INHA,11,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,GABAergic neuron,INHA,1,1,100.0,1.1829473556565238
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,astrocyte,INHA,35,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,basophil,INHA,1,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,capillary endothelial cell,INHA,28,1,3.571428571428571,0.0758307586956283
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,conventional dendritic cell,INHA,4,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,corticotroph,INHA,10,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,endothelial cell of sinusoid,INHA,2,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,ependymal cell,INHA,4,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,erythroid lineage cell,INHA,738,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,erythroid progenitor cell,INHA,57,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,fibroblast,INHA,4,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,gonadtroph,INHA,4,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,granulocyte monocyte progenitor cell,INHA,27,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,hematopoietic precursor cell,INHA,25,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,leptomeningeal cell,INHA,5,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,lymphocyte,INHA,113,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,macrophage,INHA,120,1,0.8333333333333334,0.0126908526921917
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,mammotroph,INHA,9,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,megakaryocyte progenitor cell,INHA,9,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,monocyte,INHA,82,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,neuroendocrine cell,INHA,5,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,neutrophil,INHA,897,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,oligodendrocyte,INHA,122,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,oligodendrocyte precursor cell,INHA,15,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,pericyte,INHA,7,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,plasma cell,INHA,60,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,plasmacytoid dendritic cell,INHA,7,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,somatotroph,INHA,19,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,thyrotroph,INHA,9,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,unknown,INHA,95,0,0.0,0.0
+Tabula Microcebus hypothalamus-pituitary,Microcebus murinus,vascular associated smooth muscle cell,INHA,1,0,0.0,0.0
+GSE118127 adult human ovary,Homo sapiens,B cell,FSHR,154,0,0.0,0.0
+GSE118127 adult human ovary,Homo sapiens,T cell,FSHR,1121,0,0.0,0.0
+GSE118127 adult human ovary,Homo sapiens,endothelial cell,FSHR,2224,0,0.0,0.0
+GSE118127 adult human ovary,Homo sapiens,granulosa cell,FSHR,4768,222,4.656040268456376,0.0606174296052037
+GSE118127 adult human ovary,Homo sapiens,innate lymphoid cell,FSHR,593,1,0.1686340640809443,0.0013727958905561
+GSE118127 adult human ovary,Homo sapiens,natural killer cell,FSHR,613,0,0.0,0.0
+GSE118127 adult human ovary,Homo sapiens,smooth muscle cell,FSHR,725,0,0.0,0.0
+GSE118127 adult human ovary,Homo sapiens,stromal cell of ovary,FSHR,6399,5,0.0781372089388967,0.0009272081720754
+GSE118127 adult human ovary,Homo sapiens,theca cell,FSHR,4079,13,0.3187055650894827,0.0045938519486863
+GSE118127 adult human ovary,Homo sapiens,B cell,LHCGR,154,0,0.0,0.0
+GSE118127 adult human ovary,Homo sapiens,T cell,LHCGR,1121,0,0.0,0.0
+GSE118127 adult human ovary,Homo sapiens,endothelial cell,LHCGR,2224,0,0.0,0.0
+GSE118127 adult human ovary,Homo sapiens,granulosa cell,LHCGR,4768,4,0.0838926174496644,0.0009952154048233
+GSE118127 adult human ovary,Homo sapiens,innate lymphoid cell,LHCGR,593,0,0.0,0.0
+GSE118127 adult human ovary,Homo sapiens,natural killer cell,LHCGR,613,0,0.0,0.0
+GSE118127 adult human ovary,Homo sapiens,smooth muscle cell,LHCGR,725,0,0.0,0.0
+GSE118127 adult human ovary,Homo sapiens,stromal cell of ovary,LHCGR,6399,2,0.0312548835755586,0.0006817790547733
+GSE118127 adult human ovary,Homo sapiens,theca cell,LHCGR,4079,33,0.8090218190733023,0.0102968909198313
+GSE118127 adult human ovary,Homo sapiens,B cell,CYP19A1,154,0,0.0,0.0
+GSE118127 adult human ovary,Homo sapiens,T cell,CYP19A1,1121,1,0.0892060660124888,0.0015327514371584
+GSE118127 adult human ovary,Homo sapiens,endothelial cell,CYP19A1,2224,2,0.0899280575539568,0.0015038630175551
+GSE118127 adult human ovary,Homo sapiens,granulosa cell,CYP19A1,4768,249,5.222315436241611,0.0745861089077358
+GSE118127 adult human ovary,Homo sapiens,innate lymphoid cell,CYP19A1,593,2,0.3372681281618886,0.0030407363485187
+GSE118127 adult human ovary,Homo sapiens,natural killer cell,CYP19A1,613,0,0.0,0.0
+GSE118127 adult human ovary,Homo sapiens,smooth muscle cell,CYP19A1,725,1,0.1379310344827586,0.0027376309488441
+GSE118127 adult human ovary,Homo sapiens,stromal cell of ovary,CYP19A1,6399,3,0.046882325363338,0.0008685490927283
+GSE118127 adult human ovary,Homo sapiens,theca cell,CYP19A1,4079,6,0.1470948761951458,0.00230738928356
+GSE118127 adult human ovary,Homo sapiens,B cell,ESR2,154,2,1.2987012987012987,0.0156803604508866
+GSE118127 adult human ovary,Homo sapiens,T cell,ESR2,1121,11,0.9812667261373774,0.0187147955939648
+GSE118127 adult human ovary,Homo sapiens,endothelial cell,ESR2,2224,63,2.83273381294964,0.047045528810263
+GSE118127 adult human ovary,Homo sapiens,granulosa cell,ESR2,4768,169,3.5444630872483223,0.052360410189821
+GSE118127 adult human ovary,Homo sapiens,innate lymphoid cell,ESR2,593,2,0.3372681281618886,0.0039357301526983
+GSE118127 adult human ovary,Homo sapiens,natural killer cell,ESR2,613,8,1.3050570962479608,0.0272643062082063
+GSE118127 adult human ovary,Homo sapiens,smooth muscle cell,ESR2,725,3,0.4137931034482758,0.0073893148415929
+GSE118127 adult human ovary,Homo sapiens,stromal cell of ovary,ESR2,6399,41,0.6407251132989529,0.0098666737848442
+GSE118127 adult human ovary,Homo sapiens,theca cell,ESR2,4079,44,1.078695758764403,0.0158330501704778
+GSE118127 adult human ovary,Homo sapiens,B cell,INHA,154,1,0.6493506493506493,0.0110870929474002
+GSE118127 adult human ovary,Homo sapiens,T cell,INHA,1121,5,0.4460303300624442,0.0097434654707241
+GSE118127 adult human ovary,Homo sapiens,endothelial cell,INHA,2224,3,0.1348920863309352,0.0023975676065405
+GSE118127 adult human ovary,Homo sapiens,granulosa cell,INHA,4768,1289,27.034395973154364,0.4896502354748202
+GSE118127 adult human ovary,Homo sapiens,innate lymphoid cell,INHA,593,5,0.8431703204047217,0.0109308434079569
+GSE118127 adult human ovary,Homo sapiens,natural killer cell,INHA,613,1,0.1631321370309951,0.0034119449562802
+GSE118127 adult human ovary,Homo sapiens,smooth muscle cell,INHA,725,2,0.2758620689655172,0.0055133078117177
+GSE118127 adult human ovary,Homo sapiens,stromal cell of ovary,INHA,6399,109,1.7033911548679483,0.0278113586013448
+GSE118127 adult human ovary,Homo sapiens,theca cell,INHA,4079,244,5.981858298602599,0.1024934222503497
+GSE118127 adult human ovary,Homo sapiens,B cell,INHBA,154,0,0.0,0.0
+GSE118127 adult human ovary,Homo sapiens,T cell,INHBA,1121,0,0.0,0.0
+GSE118127 adult human ovary,Homo sapiens,endothelial cell,INHBA,2224,15,0.6744604316546763,0.011972714052621
+GSE118127 adult human ovary,Homo sapiens,granulosa cell,INHBA,4768,336,7.046979865771812,0.1070672464006921
+GSE118127 adult human ovary,Homo sapiens,innate lymphoid cell,INHBA,593,45,7.588532883642496,0.1373803209464618
+GSE118127 adult human ovary,Homo sapiens,natural killer cell,INHBA,613,2,0.3262642740619902,0.0054994557061012
+GSE118127 adult human ovary,Homo sapiens,smooth muscle cell,INHBA,725,54,7.448275862068964,0.1351527688521694
+GSE118127 adult human ovary,Homo sapiens,stromal cell of ovary,INHBA,6399,258,4.031879981247069,0.0770596548609617
+GSE118127 adult human ovary,Homo sapiens,theca cell,INHBA,4079,54,1.323853885756313,0.0213349285508965
+GSE118127 adult human ovary,Homo sapiens,B cell,CGA,154,0,0.0,0.0
+GSE118127 adult human ovary,Homo sapiens,T cell,CGA,1121,0,0.0,0.0
+GSE118127 adult human ovary,Homo sapiens,endothelial cell,CGA,2224,0,0.0,0.0
+GSE118127 adult human ovary,Homo sapiens,granulosa cell,CGA,4768,0,0.0,0.0
+GSE118127 adult human ovary,Homo sapiens,innate lymphoid cell,CGA,593,0,0.0,0.0
+GSE118127 adult human ovary,Homo sapiens,natural killer cell,CGA,613,0,0.0,0.0
+GSE118127 adult human ovary,Homo sapiens,smooth muscle cell,CGA,725,0,0.0,0.0
+GSE118127 adult human ovary,Homo sapiens,stromal cell of ovary,CGA,6399,0,0.0,0.0
+GSE118127 adult human ovary,Homo sapiens,theca cell,CGA,4079,0,0.0,0.0
+GSE118127 adult human ovary,Homo sapiens,B cell,FSHB,154,0,0.0,0.0
+GSE118127 adult human ovary,Homo sapiens,T cell,FSHB,1121,0,0.0,0.0
+GSE118127 adult human ovary,Homo sapiens,endothelial cell,FSHB,2224,0,0.0,0.0
+GSE118127 adult human ovary,Homo sapiens,granulosa cell,FSHB,4768,0,0.0,0.0
+GSE118127 adult human ovary,Homo sapiens,innate lymphoid cell,FSHB,593,0,0.0,0.0
+GSE118127 adult human ovary,Homo sapiens,natural killer cell,FSHB,613,0,0.0,0.0
+GSE118127 adult human ovary,Homo sapiens,smooth muscle cell,FSHB,725,0,0.0,0.0
+GSE118127 adult human ovary,Homo sapiens,stromal cell of ovary,FSHB,6399,0,0.0,0.0
+GSE118127 adult human ovary,Homo sapiens,theca cell,FSHB,4079,0,0.0,0.0

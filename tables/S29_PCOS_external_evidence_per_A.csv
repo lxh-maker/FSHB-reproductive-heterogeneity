@@ -1,0 +1,8 @@
+study,ancestry,rsid,effect_allele,OR,CI_lower,CI_upper,P,cases,controls,diagnostic_definition,independence,DOI
+Day2015 23andMe,European,rs11031006,A,1.11,1.05,1.18,0.00029,5184,82759.0,self-reported PCOS,independent source,10.1038/ncomms9464
+Day2015 Rotterdam follow-up,European,rs11031006,A,1.25,1.14,1.37,4.4e-06,1875,,Rotterdam criteria; includes deCODE,overlaps NIH arm at deCODE,10.1038/ncomms9464
+Day2015 NIH follow-up,European,rs11031006,A,1.29,1.11,1.52,0.0014,861,,NIH criteria; includes deCODE,overlaps Rotterdam arm at deCODE,10.1038/ncomms9464
+Day2015 deduplicated combined,European,rs11031006,A,1.16,1.11,1.22,1.3e-09,7229,181645.0,self-report plus clinical criteria,core external comparison; no EstBB/FinnGen/UKB,10.1038/ncomms9464
+Day2018 clinical meta-analysis,European,rs11031006,A,1.1717519242252,1.121640112163607,1.224102594973161,1.062e-12,10074,103164.0,mixed NIH/Rotterdam/self-report source meta-analysis,partly overlapping: includes EGCUT/EstBB and Day2015 cohorts,10.1371/journal.pgen.1007813
+Korean2020,Korean,rs11031006,A,1.37,1.02,1.83,0.0331,883,927.0,ESHRE/Rotterdam-style clinical criteria,independent; nominal only and not significant after 12-variant correction,10.1038/s41598-020-66633-2
+Zhao2025 Chinese-only meta-analysis,Chinese,rs11031006,A,1.5926610180289227,1.4645063358646484,1.7320301430115204,1.564e-27,12419,34235.0,four Chinese cohorts; cohort-specific ascertainment in the source study,independent of EstBB/FinnGen/UKB/BBJ; public full-summary lookup,10.1038/s41588-025-02393-x

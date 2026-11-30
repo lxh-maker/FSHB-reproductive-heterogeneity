@@ -1,0 +1,11 @@
+{
+  "common_SNPs_outside_FSHB": 1135673,
+  "nonassociated_blocks": 1987,
+  "null_region_SNPs": 814048,
+  "block_width_bp": 1000000,
+  "region_exclusion_P_any_trait": 0.0001,
+  "alternative_P": 1e-05,
+  "alternative_null_region_SNPs": 1016940,
+  "allele_alignment": "all Z scores aligned to first GWAS A1; incompatible allele pairs asserted absent",
+  "interpretation": "Descriptive composite error-correlation proxy for HyPrColoc sensitivity with full assumed disease overlap; not phenotypic correlation, not genetic correlation, not estimated overlap fraction. Region selection can attenuate estimates and LD remains."
+}

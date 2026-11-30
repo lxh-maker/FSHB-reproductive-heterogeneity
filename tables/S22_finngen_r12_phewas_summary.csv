@@ -1,0 +1,7 @@
+rsid,female_reproductive,quantitative,n_tested,n_bonf,n_fdr
+rs11031005,False,False,2266,0,5
+rs11031005,False,True,3,0,0
+rs11031005,True,False,201,21,29
+rs11031006,False,False,2266,0,5
+rs11031006,False,True,3,0,0
+rs11031006,True,False,201,21,29

@@ -1,0 +1,5 @@
+reference_donor,subset,n_cells,relationship,partial_rank_r,adjustment,interpretation
+HF1 only,all_cells,14279,enhancer_promoter,0.005508019161806123,"log RNA library size, log ATAC peak-count depth, RNA cluster","descriptive within-donor association, not donor replication or physical contact"
+HF1 only,all_cells,14279,enhancer_FSHB_RNA,0.027924567779125203,"log RNA library size, log ATAC peak-count depth, RNA cluster","descriptive within-donor association, not donor replication or physical contact"
+HF1 only,gonadotroph,4699,enhancer_promoter,-0.008437721421947415,"log RNA library size, log ATAC peak-count depth, RNA cluster","descriptive within-donor association, not donor replication or physical contact"
+HF1 only,gonadotroph,4699,enhancer_FSHB_RNA,0.026196830559368584,"log RNA library size, log ATAC peak-count depth, RNA cluster","descriptive within-donor association, not donor replication or physical contact"

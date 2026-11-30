@@ -1,0 +1,6 @@
+metric,value
+n_tests,53498.0
+first_order_global_fdr_lt_0_05,35.0
+delta_global_fdr_lt_0_05,34.0
+median_delta_to_first_order_se_ratio,1.000295519612467
+max_delta_to_first_order_se_ratio,1.1615524721771902

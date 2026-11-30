@@ -1,0 +1,15 @@
+﻿figure,alt_text
+Main Figure 1,"A common screen of 53,498 tests prioritizes 35 protein-outcome pairs. Eight FSHB associations have opposing disease odds ratios per rs11031006-A."
+Main Figure 2,"Strict multi-signal colocalization is stable across five LD repairs for endometriosis and ovarian cyst, while leiomyoma and bleeding are prior sensitive. The protein credible set contains two unresolved variants."
+Main Figure 3,"Six-diagnosis factor loadings, two linked SNP heterogeneity tests, leave-one-diagnosis-out sensitivity with a flagged boundary fit, and exploratory selected direct paths, all SNP effects aligned to C or A."
+Main Figure 4,Separate UKB and KARMA protein effects; a mirror forest of opposing reproductive-disease effects per rs11031006-A; clinical female-infertility subtype estimates showing positive anovulatory and negative anatomical effects; and endocrine/cycle quantitative-trait triangulation.
+Main Figure 5,"A clinically oriented FSH-axis trajectory, donor-level pituitary FSHB and ovarian FSHR localization, and all prespecified univariable hormone-to-outcome estimates; mediation and prediction remain unestablished."
+Supplementary Figure S1,"Strict multi-signal colocalization ranges across five LD repairs preserve support for endometriosis and ovarian cyst, with both protein candidates retained."
+Supplementary Figure S2,"Memberships and first-cluster posterior probabilities change under independence, assumed correlation, empirical-null and intercept proxies; the fixed eight-diagnosis cluster is not robust."
+Supplementary Figure S3,"Two linked candidate coefficients across twenty-one Bonferroni-significant reproductive endpoints, which contain nested diagnoses and are not independent replications."
+Supplementary Figure S4,"All donor-level marker contrasts in human pituitary and two ovarian datasets, including null or inconsistent ovarian INHA, LHCGR and the first small FSHR sample."
+Supplementary Figure S5,"All sixteen hormone-to-outcome random-effects estimates, with heterogeneous LH and testosterone comparisons and nonsignificant estradiol results retained."
+Supplementary Figure S6,"Only two enhancer and three promoter donors support an evaluable contrast, with nonsignificant donor tests. The NR5A1 score change is a sequence prediction, not measured occupancy."
+Supplementary Figure S7,All 2470 phenotype tests per candidate with reproductive and other/unclassified categories; the global Bonferroni threshold is shown and nonsignificant tests retained.
+Supplementary Figure S8,Posterior contributions of the two candidates change across first-cluster configurations; contributions are conditional on different cluster memberships.
+Supplementary Figure S9,"All external PCOS estimates point to risk per rs11031006-A. Day2015 diagnostic arms overlap, Chinese 2025 is independently sourced, and Korean 2020 is nominal in its original multiple-testing setting."
